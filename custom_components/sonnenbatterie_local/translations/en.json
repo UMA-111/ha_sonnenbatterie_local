@@ -1,0 +1,182 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect sonnenBatterie",
+        "description": "No credentials required. The values are read from the battery's /api/v1/status.",
+        "data": {
+          "host": "IP address or hostname",
+          "scan_interval": "Update interval (seconds)"
+        },
+        "data_description": {
+          "host": "For example 192.168.178.25"
+        }
+      },
+      "reconfigure": {
+        "title": "Change connection",
+        "description": "Change the address or the update interval.",
+        "data": {
+          "host": "IP address or hostname",
+          "scan_interval": "Update interval (seconds)"
+        },
+        "data_description": {
+          "host": "For example 192.168.178.25"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The battery can't be reached at this address or responds with an error.",
+      "invalid_host": "This is not a valid address.",
+      "invalid_response": "A device responds at this address, but not with sonnenBatterie status data."
+    },
+    "abort": {
+      "already_configured": "This battery is already configured.",
+      "reconfigure_successful": "The changes were saved."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "battery_charging": {
+        "name": "Battery charging"
+      },
+      "battery_discharging": {
+        "name": "Battery discharging"
+      },
+      "flow_consumption_battery": {
+        "name": "Flow battery to consumption"
+      },
+      "flow_consumption_grid": {
+        "name": "Flow grid to consumption"
+      },
+      "flow_consumption_production": {
+        "name": "Flow production to consumption"
+      },
+      "flow_grid_battery": {
+        "name": "Flow grid to battery"
+      },
+      "flow_production_battery": {
+        "name": "Flow production to battery"
+      },
+      "flow_production_grid": {
+        "name": "Flow production to grid"
+      },
+      "discharge_not_allowed": {
+        "name": "Discharge not allowed"
+      },
+      "generator_autostart": {
+        "name": "Generator autostart"
+      },
+      "system_installed": {
+        "name": "System installed"
+      }
+    },
+    "sensor": {
+      "battery_state": {
+        "name": "Battery state",
+        "state": {
+          "standby": "Standby",
+          "charging": "Charging",
+          "discharging": "Discharging"
+        }
+      },
+      "usoc": {
+        "name": "State of charge (user)"
+      },
+      "rsoc": {
+        "name": "State of charge (real)"
+      },
+      "remaining_capacity": {
+        "name": "Remaining capacity"
+      },
+      "backup_buffer": {
+        "name": "Backup buffer"
+      },
+      "consumption": {
+        "name": "Consumption"
+      },
+      "consumption_avg": {
+        "name": "Average consumption"
+      },
+      "production": {
+        "name": "Production"
+      },
+      "grid_feed_in": {
+        "name": "Grid power"
+      },
+      "grid_import": {
+        "name": "Grid import"
+      },
+      "grid_export": {
+        "name": "Grid export"
+      },
+      "battery_power": {
+        "name": "Battery power"
+      },
+      "battery_charge_power": {
+        "name": "Charge power"
+      },
+      "battery_discharge_power": {
+        "name": "Discharge power"
+      },
+      "frequency": {
+        "name": "Grid frequency"
+      },
+      "ac_voltage": {
+        "name": "AC voltage"
+      },
+      "battery_voltage": {
+        "name": "Battery voltage"
+      },
+      "apparent_output": {
+        "name": "Apparent power"
+      },
+      "apparent_power_l1": {
+        "name": "Apparent power L1"
+      },
+      "apparent_power_l2": {
+        "name": "Apparent power L2"
+      },
+      "apparent_power_l3": {
+        "name": "Apparent power L3"
+      },
+      "system_status": {
+        "name": "System status"
+      },
+      "operating_mode": {
+        "name": "Operating mode",
+        "state": {
+          "1": "Manual",
+          "2": "Automatic",
+          "4": "Test",
+          "6": "Extension module",
+          "10": "Time of use",
+          "11": "Optimizing"
+        }
+      },
+      "timestamp": {
+        "name": "Battery clock"
+      },
+      "nvm_reinit_status": {
+        "name": "NVM reinit status"
+      },
+      "energy_production": {
+        "name": "Energy production"
+      },
+      "energy_consumption": {
+        "name": "Energy consumption"
+      },
+      "energy_grid_import": {
+        "name": "Energy grid import"
+      },
+      "energy_grid_export": {
+        "name": "Energy grid export"
+      },
+      "energy_battery_charge": {
+        "name": "Energy battery charged"
+      },
+      "energy_battery_discharge": {
+        "name": "Energy battery discharged"
+      }
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sonnenbatterie verbinden",
+        "description": "Es werden keine Zugangsdaten benötigt. Die Werte kommen aus /api/v1/status der Batterie.",
+        "data": {
+          "host": "IP-Adresse oder Hostname",
+          "scan_interval": "Abfrageintervall (Sekunden)"
+        },
+        "data_description": {
+          "host": "Zum Beispiel 192.168.178.25"
+        }
+      },
+      "reconfigure": {
+        "title": "Verbindung ändern",
+        "description": "Adresse oder Abfrageintervall anpassen.",
+        "data": {
+          "host": "IP-Adresse oder Hostname",
+          "scan_interval": "Abfrageintervall (Sekunden)"
+        },
+        "data_description": {
+          "host": "Zum Beispiel 192.168.178.25"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Die Batterie ist unter dieser Adresse nicht erreichbar oder antwortet mit einem Fehler.",
+      "invalid_host": "Das ist keine gültige Adresse.",
+      "invalid_response": "Unter dieser Adresse antwortet ein Gerät, aber nicht mit den Statusdaten einer sonnenBatterie."
+    },
+    "abort": {
+      "already_configured": "Diese Batterie ist bereits eingerichtet.",
+      "reconfigure_successful": "Die Änderungen wurden gespeichert."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "battery_charging": {
+        "name": "Batterie lädt"
+      },
+      "battery_discharging": {
+        "name": "Batterie entlädt"
+      },
+      "flow_consumption_battery": {
+        "name": "Fluss Batterie zu Verbrauch"
+      },
+      "flow_consumption_grid": {
+        "name": "Fluss Netz zu Verbrauch"
+      },
+      "flow_consumption_production": {
+        "name": "Fluss Produktion zu Verbrauch"
+      },
+      "flow_grid_battery": {
+        "name": "Fluss Netz zu Batterie"
+      },
+      "flow_production_battery": {
+        "name": "Fluss Produktion zu Batterie"
+      },
+      "flow_production_grid": {
+        "name": "Fluss Produktion zu Netz"
+      },
+      "discharge_not_allowed": {
+        "name": "Entladen gesperrt"
+      },
+      "generator_autostart": {
+        "name": "Generator-Autostart"
+      },
+      "system_installed": {
+        "name": "System installiert"
+      }
+    },
+    "sensor": {
+      "battery_state": {
+        "name": "Batteriezustand",
+        "state": {
+          "standby": "Standby",
+          "charging": "Lädt",
+          "discharging": "Entlädt"
+        }
+      },
+      "usoc": {
+        "name": "Ladestand (Benutzer)"
+      },
+      "rsoc": {
+        "name": "Ladestand (real)"
+      },
+      "remaining_capacity": {
+        "name": "Restkapazität"
+      },
+      "backup_buffer": {
+        "name": "Notstromreserve"
+      },
+      "consumption": {
+        "name": "Verbrauch"
+      },
+      "consumption_avg": {
+        "name": "Verbrauch Durchschnitt"
+      },
+      "production": {
+        "name": "Produktion"
+      },
+      "grid_feed_in": {
+        "name": "Netzleistung"
+      },
+      "grid_import": {
+        "name": "Netzbezug"
+      },
+      "grid_export": {
+        "name": "Netzeinspeisung"
+      },
+      "battery_power": {
+        "name": "Batterieleistung"
+      },
+      "battery_charge_power": {
+        "name": "Ladeleistung"
+      },
+      "battery_discharge_power": {
+        "name": "Entladeleistung"
+      },
+      "frequency": {
+        "name": "Netzfrequenz"
+      },
+      "ac_voltage": {
+        "name": "Netzspannung"
+      },
+      "battery_voltage": {
+        "name": "Batteriespannung"
+      },
+      "apparent_output": {
+        "name": "Scheinleistung"
+      },
+      "apparent_power_l1": {
+        "name": "Scheinleistung L1"
+      },
+      "apparent_power_l2": {
+        "name": "Scheinleistung L2"
+      },
+      "apparent_power_l3": {
+        "name": "Scheinleistung L3"
+      },
+      "system_status": {
+        "name": "Systemstatus"
+      },
+      "operating_mode": {
+        "name": "Betriebsmodus",
+        "state": {
+          "1": "Manuell",
+          "2": "Automatisch",
+          "4": "Testbetrieb",
+          "6": "Erweiterungsmodul",
+          "10": "Zeitgesteuert",
+          "11": "Auto-Optimierung"
+        }
+      },
+      "timestamp": {
+        "name": "Uhrzeit der Batterie"
+      },
+      "nvm_reinit_status": {
+        "name": "NVM-Reinit-Status"
+      },
+      "energy_production": {
+        "name": "Energie Produktion"
+      },
+      "energy_consumption": {
+        "name": "Energie Verbrauch"
+      },
+      "energy_grid_import": {
+        "name": "Energie Netzbezug"
+      },
+      "energy_grid_export": {
+        "name": "Energie Netzeinspeisung"
+      },
+      "energy_battery_charge": {
+        "name": "Energie Batterie geladen"
+      },
+      "energy_battery_discharge": {
+        "name": "Energie Batterie entladen"
+      }
+    }
+  }
+}
